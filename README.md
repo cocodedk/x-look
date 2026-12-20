@@ -1,7 +1,7 @@
 # X Look — reading mode for x.com
 
 [![Latest release](https://img.shields.io/github/v/release/cocodedk/x-look)](https://github.com/cocodedk/x-look/releases/latest)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Website](https://img.shields.io/badge/website-xlook.cocode.dk-informational)](https://xlook.cocode.dk/)
 
 A small Chrome extension (MV3) that turns x.com into something you can open at
